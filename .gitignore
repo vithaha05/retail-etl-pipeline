@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Logs
+data/*.csv
+db/*.db
+dashboards/*.csv
+*.log
+
+# OS
+.DS_Store

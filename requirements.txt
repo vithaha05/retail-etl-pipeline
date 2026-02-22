@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+numpy
+matplotlib
+seaborn
+prophet
